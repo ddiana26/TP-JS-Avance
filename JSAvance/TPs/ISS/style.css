@@ -1,0 +1,17 @@
+#map {
+    width: 600px;
+    height: 600px;
+
+    max-width: 90vw;
+    max-height: 90vw;
+
+    margin: 20px auto;
+    border: 2px solid #333;
+    border-radius: 8px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f4f4f4;
+}
